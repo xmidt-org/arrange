@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/arrange instead.
 module github.com/xmidt-org/arrange
 
 go 1.24

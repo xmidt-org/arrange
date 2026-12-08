@@ -5,6 +5,11 @@
 > [https://github.com/rdkcentral/arrange](https://github.com/rdkcentral/arrange).
 > Please open issues and pull requests there.
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/arrange](https://github.com/rdkcentral/arrange).
+> Please open issues and pull requests there.
+
 Arrange is a companion to [fx](go.uber.org/fx) that adds some standard, opinionated APIs for common dependency injection tasks.  Refer to the godoc for more information and examples.
 
 [![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/arrange)](https://goreportcard.com/report/github.com/xmidt-org/arrange)
